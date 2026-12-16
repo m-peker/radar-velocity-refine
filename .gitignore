@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+outputs/
+data/
+*.json
+*.pkl
+*.parquet
+!tools/ts_cfgs/*.yaml

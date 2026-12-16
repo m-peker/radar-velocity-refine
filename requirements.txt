@@ -1,0 +1,11 @@
+numpy==1.26.4
+pandas==2.0.3
+pyarrow==11.0.0
+scipy==1.11.1
+pyquaternion==0.9.9
+tqdm==4.65.0
+matplotlib==3.7.2
+nuscenes-devkit==1.2.0
+# optional
+truckscenes-devkit==1.2.0   # MAN TruckScenes
+motmetrics==1.4.0           # tracking evaluation (tools/track_eval.py)
